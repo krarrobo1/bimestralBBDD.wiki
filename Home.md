@@ -13,7 +13,7 @@ Como un preámbulo presentamos el siguiente esquema en el cual se fundamenta nue
 A diferencia de las bases de datos relacionales, este tipo de base de datos no requiere de un esquema predefinido por lo que tendremos la libertad de esquema y de tipo de datos.
 
 En nuestros documentos definimos el presente tipo de Objeto.
-![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51193907_526461331090731_5906491862146875392_n.png?_nc_cat=100&_nc_ht=scontent.fuio13-1.fna&oh=65f20bd1aae87a50a8a10f80b6f47525&oe=5CEEC70F)
+![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51435179_488944304965654_8090161077767110656_n.png?_nc_cat=102&_nc_ht=scontent.fuio13-1.fna&oh=95058c9c60d6dc61bbc386f74df52cf5&oe=5CF27E07)
 En el cual constan todas las entidades del tema de Femicidios con sus respectivos atributos.
 
 3.Base de Datos Orientada a Grafos:
