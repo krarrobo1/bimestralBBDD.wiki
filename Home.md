@@ -63,8 +63,21 @@ En nuestros documentos definimos una misma estructura en todos ellos al tener el
 ### Bases de Datos Orientada a Grafos (BDOG):
 <p>Las bases de datos orientadas a grafos (BDOG) ayudan a encontrar relaciones y dar sentido a un contexto completo. Una de las más conocidas es Neo4j, un servicio implementado en Java el cual usamos para la presente representación.</p>
 <p>Neo4j usa grafos para representar datos y las relaciones entre ellos. </p>
-<p>Las bases de datos orientadas a grafos nos permiten hacer relaciones mas dinámicas ya que podemos relacionar nodos de forma mas concisa. Si comparamos con las Bases de Datos relacionales, donde los nodos representan entidades y las aristas las relaciones.</p>
+<p>Es una base de datos orientada a grafos, esta nos permite hacer relaciones mas simples, ya que los datos no están estructurados, y prácticamente podemos darle cualquier diseño, este tipo de base es usado en empresas como: Walmart, eBay, CISCO, etc</p>
+<p> Si hacemos una breve comparación con las relacionales tendríamos: </p>
+<ul>
+  <li>Entidad -> Nodo</li>
+  <li>Arista -> Relación</li>
+</ul>    
 
-![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51272977_234406640833355_1368424009829449728_n.png?_nc_cat=100&_nc_ht=scontent.fuio13-1.fna&oh=c874a63588e04660a5ddd143e161801e&oe=5CB64BE1)
+Neo4j cuenta con su propia sintaxis, para poder crear tanto nodos como aristas utilizamos las siguientes sentencias:
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51391245_1871268379662961_2448986499593535488_n.png?_nc_cat=106&_nc_ht=scontent.fuio5-1.fna&oh=dae7320415e2b5a659ecdacf8855f362&oe=5CF826D1)
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51609170_231198241161751_4841724140383633408_n.png?_nc_cat=107&_nc_ht=scontent.fuio5-1.fna&oh=643344f18de21fb3a061141a85d24708&oe=5CEB5DDC)
+
+Este conjunto de nodos y aristas relacionadas entre si dieron forma a una estructura relacional mas compleja en forma de grafo:
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51648869_300219477358275_7890185755492876288_n.png?_nc_cat=110&_nc_ht=scontent.fuio5-1.fna&oh=ad40b39d3d7066e5699b18dbb37bed4a&oe=5CF1DD95)
 
 
