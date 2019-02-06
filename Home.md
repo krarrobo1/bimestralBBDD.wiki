@@ -25,6 +25,8 @@ Siguiendo las fases de diseño de base de datos, en primera instancia realizamos
 
 <p>Eso en lo que respecta el diseño, luego para la insercion de datos se presentaron ciertas dificultades al manejar 104 registros de femicidios en lo que respecta al periodio Marzo-Abril, Tomamos en cuenta la estructura de nuestra tabla principal "Femicidio" la cual se relaciona con prácticamente todas las tablas. Primeramente tuvimos que crear los catálogos basándonos en las ubicaciones seguidamente por las categorías de las noticias ,keywords que en muchos de los casos eran varías asi mismo en el tipo de relacion que tenia el agresor con la victima y a la par ir insertando tanto victimas como agresores.</p>
 
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51352780_383132835571582_3666918527568183296_n.png?_nc_cat=110&_nc_ht=scontent.fuio5-1.fna&oh=d33d92ef631852550dcda90ec4f7a5df&oe=5CB603FE)
+
 <p>Nos ayudamos de herramientas como Excel con la función "CONCATENAR" para poder crear múltiples sentencias en serie y trabajar de manera más óptima</p>
 
 ![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51229428_292212468154288_7270651102595383296_n.png?_nc_cat=103&_nc_ht=scontent.fuio5-1.fna&oh=9e63071fcfe559b3f2557fcbf5a8740e&oe=5CED919B)
@@ -36,18 +38,27 @@ Siguiendo las fases de diseño de base de datos, en primera instancia realizamos
 <p>A diferencia de las bases de datos relacionales, este tipo de base de datos no requiere de un esquema predefinido por lo que tendremos libertad de esquema y de tipos de dato.</p>
 <p>Utilizamos el motor de Base de Datos NoSql MongoDB</p>
 <p> En un principio tuvimos que familiarizarnos con la consola de mongo y sus comandos para poder inicializar el servicio, crear la base y usuario administrador con sus respectivos roles </p>
-*img*
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/52326924_423757201727304_3588009129253273600_n.png?_nc_cat=100&_nc_ht=scontent.fuio5-1.fna&oh=a514d1e1505085e1083f96a4ff2abd5e&oe=5CEFED72)
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51261440_2334035773325735_4052517036385894400_n.png?_nc_cat=103&_nc_ht=scontent.fuio5-1.fna&oh=3c2e3989c01bdfdcc6aaf155e589d703&oe=5CF27AF1)
+
 <p> Para crear cada documento primeramente se intento hacerlo desde consola, dicho intento resulto fallido debido a que la consola arrojaba errores de sintaxis debido a los espacios en blanco. La solución fue usar la interfaz gráfica Compass desarrollada por la misma empresa MongoDB la cual resulto ser un entorno más amigable para usuarios principiantes.</p>
-*img*
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51685750_306431150015121_4993969293528924160_n.png?_nc_cat=103&_nc_ht=scontent.fuio5-1.fna&oh=08c7111b1465edc2aef2e30cfb119f16&oe=5CFA9C3F)
+
 <p> Este tipo de base de datos almacena información en lo que se conoce como Documentos </p>
 <p> Un documento consiste en un objeto JSON (JavaScript Object Notation) el cual podrá tener diferentes atributos según como planteemos la estructura del documento</p>
 En nuestros documentos definimos una misma estructura en todos ellos al tener el caso de que los femicidios compartían en su mayoría los mismos atributos.
 
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51551195_2230720160581850_9098588728506449920_n.png?_nc_cat=103&_nc_ht=scontent.fuio5-1.fna&oh=7b1e45f1dcc25527b953ee4e32a65289&oe=5CE84790)
 
-![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51435179_488944304965654_8090161077767110656_n.png?_nc_cat=102&_nc_ht=scontent.fuio13-1.fna&oh=95058c9c60d6dc61bbc386f74df52cf5&oe=5CF27E07)
 
 <p>Una de las ventajas de los documentos JSON en general es que podemos anidar dentro de ellos otros objetos JSON , asi mismo se pueden anidar arreglos tanto de datos primitivos como de Objetos. facilitando el almacenamiento estructurado de multiples Objetos y datos pertenecientes a un mismo documento.</p>
 <p>Aprovechando dicha caracteristica logramos tener una estructura completa y adaptable según sea el caso.</p>
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51547940_394921217941507_2898672594846744576_n.png?_nc_cat=107&_nc_ht=scontent.fuio5-1.fna&oh=97a50102451e601e59fd1f0440f87838&oe=5CBA9633)
+
 
 ### Bases de Datos Orientada a Grafos (BDOG):
 <p>Las bases de datos orientadas a grafos (BDOG) ayudan a encontrar relaciones y dar sentido a un contexto completo. Una de las más conocidas es Neo4j, un servicio implementado en Java el cual usamos para la presente representación.</p>
