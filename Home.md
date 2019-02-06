@@ -53,6 +53,7 @@ En nuestros documentos definimos una misma estructura en todos ellos al tener el
 <p>Las bases de datos orientadas a grafos (BDOG) ayudan a encontrar relaciones y dar sentido a un contexto completo. Una de las más conocidas es Neo4j, un servicio implementado en Java el cual usamos para la presente representación.</p>
 <p>Neo4j usa grafos para representar datos y las relaciones entre ellos. </p>
 <p>Las bases de datos orientadas a grafos nos permiten hacer relaciones mas dinámicas ya que podemos relacionar nodos de forma mas concisa. Si comparamos con las Bases de Datos relacionales, donde los nodos representan entidades y las aristas las relaciones.</p>
+
 ![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51272977_234406640833355_1368424009829449728_n.png?_nc_cat=100&_nc_ht=scontent.fuio13-1.fna&oh=c874a63588e04660a5ddd143e161801e&oe=5CB64BE1)
 
 
