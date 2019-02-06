@@ -35,8 +35,10 @@ Siguiendo las fases de diseño de base de datos, en primera instancia realizamos
 ### Bases de Datos no relacionales (NoSql):
 <p>A diferencia de las bases de datos relacionales, este tipo de base de datos no requiere de un esquema predefinido por lo que tendremos libertad de esquema y de tipos de dato.</p>
 <p>Utilizamos el motor de Base de Datos NoSql MongoDB</p>
-<p> En un principio tuvimos que familiarizarnos con la consola de mongo para poder inicializar el servicio, crear la base y usuario administrador con sus respectivos roles </p>
+<p> En un principio tuvimos que familiarizarnos con la consola de mongo y sus comandos para poder inicializar el servicio, crear la base y usuario administrador con sus respectivos roles </p>
+*img*
 <p> Para crear cada documento primeramente se intento hacerlo desde consola, dicho intento resulto fallido debido a que la consola arrojaba errores de sintaxis debido a los espacios en blanco. La solución fue usar la interfaz gráfica Compass desarrollada por la misma empresa MongoDB la cual resulto ser un entorno más amigable para usuarios principiantes.</p>
+*img*
 <p> Este tipo de base de datos almacena información en lo que se conoce como Documentos </p>
 <p> Un documento consiste en un objeto JSON (JavaScript Object Notation) el cual podrá tener diferentes atributos según como planteemos la estructura del documento</p>
 En nuestros documentos definimos una misma estructura en todos ellos al tener el caso de que los femicidios compartían en su mayoría los mismos atributos.
@@ -44,8 +46,7 @@ En nuestros documentos definimos una misma estructura en todos ellos al tener el
 
 ![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51435179_488944304965654_8090161077767110656_n.png?_nc_cat=102&_nc_ht=scontent.fuio13-1.fna&oh=95058c9c60d6dc61bbc386f74df52cf5&oe=5CF27E07)
 
-<p>Una de caracteristicas de los JSON es que podemos anidar dentro de ellos otros objetos JSON , asi mismo se pueden anidar Arreglos tanto de datos primitivos como de Objetos. facilitando el almacenamiento estructurado de multiples Objetos y datos pertenecientes a un mismo documento.</p>
-
+<p>Una de las ventajas de los documentos JSON en general es que podemos anidar dentro de ellos otros objetos JSON , asi mismo se pueden anidar arreglos tanto de datos primitivos como de Objetos. facilitando el almacenamiento estructurado de multiples Objetos y datos pertenecientes a un mismo documento.</p>
 <p>Aprovechando dicha caracteristica logramos tener una estructura completa y adaptable según sea el caso.</p>
 
 3.Bases de Datos Orientada a Grafos:
