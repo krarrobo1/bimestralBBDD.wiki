@@ -8,7 +8,7 @@ Es cuestión de análisis el implementar un tipo de base de datos que mejor se a
 <p>Haremos un análisis de los tipos de Bases de datos utilizados, asi mismo recalcaremos sus principales características, ventajas y desventajas a la hora de ordenar y almacenar información.
 
 
-### Base de Datos Relacionales:
+### Base de Datos Relacionales (Sql):
 <p>
 Para representar nuestro modelo de base de datos utilizamos el motor de Bases de Datos MYSQL. Escogimos dicho motor por la familiaridad que tenemos con su sintaxis y su fácil instalación. 
 </p>
@@ -31,16 +31,24 @@ Siguiendo las fases de diseño de base de datos, en primera instancia realizamos
 
 <p>Las ventajas que encontramos al usar dicha base de datos son la capacidad que estas tienen para organizar en diferentes tablas la informacion, lo cual nos sirve de ayuda para poder estructurar de mejor manera los datos evitando inconsistencias y redundancias</p>
 <p>La principal desventaja que evidenciamos fue la complejidad de poder insertar registros en una base de datos relacional, ademas los tipos de datos que insertamos tuvieron que ser primeramente formateados y validados segun el tipo de atributo especificado en el esquema de cada tabla para poder ser insertados. Y posteriormente crear las relaciones que dieron forma a la base de datos</p>
-2. Base de Datos No Relacionales:
-<p>A diferencia de las bases de datos relacionales, este tipo de base de datos no requiere de un esquema predefinido por lo que tendremos la libertad de esquema y de tipo de datos. </p>
+
+### Bases de Datos no relacionales (NoSql):
+<p>A diferencia de las bases de datos relacionales, este tipo de base de datos no requiere de un esquema predefinido por lo que tendremos libertad de esquema y de tipos de dato.</p>
+<p>Utilizamos el motor de Base de Datos NoSql MongoDB</p>
+<p> En un principio tuvimos que familiarizarnos con la consola de mongo para poder inicializar el servicio, crear la base y usuario administrador con sus respectivos roles </p>
+<p> Para crear cada documento primeramente se intento hacerlo desde consola, dicho intento resulto fallido debido a que la consola arrojaba errores de sintaxis debido a los espacios en blanco. La solución fue usar la interfaz gráfica Compass desarrollada por la misma empresa MongoDB la cual resulto ser un entorno más amigable para usuarios principiantes.</p>
+<p> Este tipo de base de datos almacena información en lo que se conoce como Documentos </p>
+<p> Un documento consiste en un objeto JSON (JavaScript Object Notation) el cual podrá tener diferentes atributos según como planteemos la estructura del documento</p>
+En nuestros documentos definimos una misma estructura en todos ellos al tener el caso de que los femicidios compartían en su mayoría los mismos atributos.
 
 
-En nuestros documentos definimos el presente tipo de Objeto.
 ![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51435179_488944304965654_8090161077767110656_n.png?_nc_cat=102&_nc_ht=scontent.fuio13-1.fna&oh=95058c9c60d6dc61bbc386f74df52cf5&oe=5CF27E07)
-En el cual constan todas las entidades del tema de Femicidios con sus respectivos atributos.
 
+<p>Una de caracteristicas de los JSON es que podemos anidar dentro de ellos otros objetos JSON , asi mismo se pueden anidar Arreglos tanto de datos primitivos como de Objetos. facilitando el almacenamiento estructurado de multiples Objetos y datos pertenecientes a un mismo documento.</p>
 
-3.Base de Datos Orientada a Grafos:
+<p>Aprovechando dicha caracteristica logramos tener una estructura completa y adaptable según sea el caso.</p>
+
+3.Bases de Datos Orientada a Grafos:
 
 Las bases de datos orientadas a grafos nos permiten hacer relaciones mas dinámicas ya que podemos relacionar nodos de forma mas concisa. Si comparamos con las Bases de Datos relacionales, donde los nodos representan entidades y las aristas las relaciones.
 ![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51272977_234406640833355_1368424009829449728_n.png?_nc_cat=100&_nc_ht=scontent.fuio13-1.fna&oh=c874a63588e04660a5ddd143e161801e&oe=5CB64BE1)
