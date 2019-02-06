@@ -1,22 +1,44 @@
 # Proyecto Bimestral Base de Datos
-### Introducción:
-El presente trabajo documenta la realización del proyecto Bimestral de la Materia de Fundamentos de Base de datos, en el desarrollamos diferentes tipos de Bases de Datos como lo son:
-* Relacionales.
-* No Relacionales.
-* Bases de Datos orientada a grafos.
+**Tutor:** Juan Carlos Morocho<br>
+**Autores:** Kelvin Arrobo, Paul Ramon 
+## Introducción:
+<p>La gestión y almacenamiento de datos son un tema de vital importancia para las empresas , quienes buscan el mejor desempeño al momento de manejar y almacenar la información de manera óptima y accesible. Actualmente en el mercado existen varias alternativas para dichos propósitos. 
+Es cuestión de análisis el implementar un tipo de base de datos que mejor se adecúe al contexto de la empresa y se debe pensar a futuro sobre qué prestaciones y dificultades podrían presentarse.</p>
+<p>El presente trabajo documenta la realización del proyecto Bimestral de la materia de Fundamentos de base de datos, en él desarrollamos diferentes tipos de Bases de datos (SQL, NoSql, Orientadas a grafos) para almacenar datos referentes a Femicidios en México en los periodos de Marzo-Abril del año 2018</p>
+<p>Haremos un análisis de los tipos de Bases de datos utilizados, asi mismo recalcaremos sus principales características, ventajas y desventajas a la hora de ordenar y almacenar información.
 
-1. Base de Datos Relacionales:
 
-Para representar nuestro modelo de base de datos utilizamos el motor de Bases de Datos MYSQL.
-Como un preámbulo presentamos el siguiente esquema en el cual se fundamenta nuestra base de datos:
-![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51615157_347044609233966_503959595518001152_n.png?_nc_cat=105&_nc_ht=scontent.fuio13-1.fna&oh=c6d68500164c05acd32fa3aa3516a23b&oe=5CEFE462)
+### Base de Datos Relacionales:
+<p>
+Para representar nuestro modelo de base de datos utilizamos el motor de Bases de Datos MYSQL. Escogimos dicho motor por la familiaridad que tenemos con su sintaxis y su fácil instalación. 
+</p>
+
+<p>
+Siguiendo las fases de diseño de base de datos, en primera instancia realizamos un diagrama E-R el cúal nos sirvió de apoyo para el diseño lógico presentado acontinuación. 
+</p>
+<p>En él se detallan las Entidades Fuertes tales como: <br> Victima, Agresor, Ubicación, Noticia, Caso, Keywords (catálogo),Relacion_con_V(catálogo), Categoria(catálogo).</p>
+<p>Así mismo las Entidades Débiles tales como: <br> Femicidio, Femicidios_Noticia(intermedia), Noticia_Keyword(intermedia), Agresor_caso(intermedia)
+</p>
+<p> Todas ellas forman se encuentran relacionadas entre sí y forman parte de nuestro diseño lógico de base de datos: </p>
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51249911_358821034718719_5575146787506749440_n.png?_nc_cat=107&_nc_ht=scontent.fuio5-1.fna&oh=3c4bf0d6ebbf2c4d54bc1f1e679bef01&oe=5CB6D961)
+
+<p>Eso en lo que respecta el diseño, luego para la insercion de datos se presentaron ciertas dificultades al manejar 104 registros de femicidios en lo que respecta al periodio Marzo-Abril, Tomamos en cuenta la estructura de nuestra tabla principal "Femicidio" la cual se relaciona con prácticamente todas las tablas. Primeramente tuvimos que crear los catálogos basándonos en las ubicaciones seguidamente por las categorías de las noticias ,keywords que en muchos de los casos eran varías asi mismo en el tipo de relacion que tenia el agresor con la victima y a la par ir insertando tanto victimas como agresores.</p>
+
+<p>Nos ayudamos de herramientas como Excel con la función "CONCATENAR" para poder crear múltiples sentencias en serie y trabajar de manera más óptima</p>
+
+![](https://scontent.fuio5-1.fna.fbcdn.net/v/t1.15752-9/51229428_292212468154288_7270651102595383296_n.png?_nc_cat=103&_nc_ht=scontent.fuio5-1.fna&oh=9e63071fcfe559b3f2557fcbf5a8740e&oe=5CED919B)
+
+<p>Las ventajas que encontramos al usar dicha base de datos son la capacidad que estas tienen para organizar en diferentes tablas la informacion, lo cual nos sirve de ayuda para poder estructurar de mejor manera los datos evitando inconsistencias y redundancias</p>
+<p>La principal desventaja que evidenciamos fue la complejidad de poder insertar registros en una base de datos relacional, ademas los tipos de datos que insertamos tuvieron que ser primeramente formateados y validados segun el tipo de atributo especificado en el esquema de cada tabla para poder ser insertados. Y posteriormente crear las relaciones que dieron forma a la base de datos</p>
 2. Base de Datos No Relacionales:
+<p>A diferencia de las bases de datos relacionales, este tipo de base de datos no requiere de un esquema predefinido por lo que tendremos la libertad de esquema y de tipo de datos. </p>
 
-A diferencia de las bases de datos relacionales, este tipo de base de datos no requiere de un esquema predefinido por lo que tendremos la libertad de esquema y de tipo de datos.
 
 En nuestros documentos definimos el presente tipo de Objeto.
 ![](https://scontent.fuio13-1.fna.fbcdn.net/v/t1.15752-9/51435179_488944304965654_8090161077767110656_n.png?_nc_cat=102&_nc_ht=scontent.fuio13-1.fna&oh=95058c9c60d6dc61bbc386f74df52cf5&oe=5CF27E07)
 En el cual constan todas las entidades del tema de Femicidios con sus respectivos atributos.
+
 
 3.Base de Datos Orientada a Grafos:
 
